@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/muesli/duf"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "duf",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "duf"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.8.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "429f78edbe860cb4000243a32136265ef3851a33843f8186b195cf28e90ff254"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "603f562c5c4fd0a14f699336342c25a63c06d693f5aed923d354831cbc907bab"
+        }
+      ],
+      "purl": "pkg:rpm/duf@0.8.1-1",
+      "type": "library",
+      "version": "0.8.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ebc3880540b25186ace220c09af859f867251f4ecaef435525a141d98d71a27a"
+        }
+      ],
+      "name": "v0.8.1.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/muesli/duf/archive/refs/tags/v0.8.1.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "v0.8.1.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/muesli/duf"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "duf",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "duf"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.8.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "429f78edbe860cb4000243a32136265ef3851a33843f8186b195cf28e90ff254"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "603f562c5c4fd0a14f699336342c25a63c06d693f5aed923d354831cbc907bab"
+        }
+      ],
+      "purl": "pkg:rpm/duf@0.8.1-1",
+      "type": "library",
+      "version": "0.8.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

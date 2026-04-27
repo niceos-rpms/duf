@@ -1,0 +1,102 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:muesli:duf:*:*:*:*:*:*:*:*",
+      "reason": "github muesli/duf"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:duf:duf:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "git",
+      "go >= 1.17"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/duf@0.8.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "603f562c5c4fd0a14f699336342c25a63c06d693f5aed923d354831cbc907bab",
+  "metadata_format": 2,
+  "package_dir": "duf",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/duf.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "v0.8.1.tar.gz",
+        "gost12": "71bf097a3d31046b129e4f416b97f3d45348150e1bc330b8f6e1603577274d5d",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "v0.8.1.tar.gz",
+        "remote_url": "https://github.com/muesli/duf/archive/refs/tags/v0.8.1.tar.gz",
+        "sha256": "ebc3880540b25186ace220c09af859f867251f4ecaef435525a141d98d71a27a",
+        "size": 138214,
+        "token": "https://github.com/muesli/duf/archive/refs/tags/v0.8.1.tar.gz",
+        "wanted": "v0.8.1.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.8.1-1",
+    "gost12": "fffb9cbf67e6b2b826b42a37b9910929d067cd301627114e9fce120159941ee6",
+    "license": "MIT",
+    "name_tag": "duf",
+    "preprocessed_sha256": "1cd7b6411391024d9195dc8b955a48ef3a6284313ab0ac4d52c1050e8adbebe1",
+    "release": "1",
+    "sha256": "429f78edbe860cb4000243a32136265ef3851a33843f8186b195cf28e90ff254",
+    "summary": "A disk usage and file system analyzer tool",
+    "url": "https://github.com/muesli/duf",
+    "version": "0.8.1"
+  },
+  "upstream_hints": {
+    "github": [
+      "muesli/duf"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}
