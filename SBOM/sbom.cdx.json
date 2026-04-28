@@ -23,29 +23,29 @@
         },
         {
           "name": "niceos:evr",
-          "value": "0.8.1-1"
+          "value": "0.9.1-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "429f78edbe860cb4000243a32136265ef3851a33843f8186b195cf28e90ff254"
+          "value": "d0792ea1c3b5736ce2b31f385268013068a5ec3a9841f3aaada788eb52539e94"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "603f562c5c4fd0a14f699336342c25a63c06d693f5aed923d354831cbc907bab"
+          "value": "72d19b7efbe1962dbe1bb71fcab6be3a4417ac329359ab4ee96e37ffa12c01fa"
         }
       ],
-      "purl": "pkg:rpm/duf@0.8.1-1",
+      "purl": "pkg:rpm/duf@0.9.1-1",
       "type": "library",
-      "version": "0.8.1-1"
+      "version": "0.9.1-1"
     },
     {
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "ebc3880540b25186ace220c09af859f867251f4ecaef435525a141d98d71a27a"
+          "content": "1334d8c1a7957d0aceebe651e3af9e1c1e0c6f298f1feb39643dd0bd8ad1e955"
         }
       ],
-      "name": "v0.8.1.tar.gz",
+      "name": "v0.9.1.tar.gz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -57,11 +57,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://github.com/muesli/duf/archive/refs/tags/v0.8.1.tar.gz"
+          "value": "https://github.com/muesli/duf/archive/refs/tags/v0.9.1.tar.gz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "v0.8.1.tar.gz"
+          "value": "v0.9.1.tar.gz"
         }
       ],
       "type": "file"
@@ -90,20 +90,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "0.8.1-1"
+          "value": "0.9.1-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "429f78edbe860cb4000243a32136265ef3851a33843f8186b195cf28e90ff254"
+          "value": "d0792ea1c3b5736ce2b31f385268013068a5ec3a9841f3aaada788eb52539e94"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "603f562c5c4fd0a14f699336342c25a63c06d693f5aed923d354831cbc907bab"
+          "value": "72d19b7efbe1962dbe1bb71fcab6be3a4417ac329359ab4ee96e37ffa12c01fa"
         }
       ],
-      "purl": "pkg:rpm/duf@0.8.1-1",
+      "purl": "pkg:rpm/duf@0.9.1-1",
       "type": "library",
-      "version": "0.8.1-1"
+      "version": "0.9.1-1"
     },
     "tools": [
       {

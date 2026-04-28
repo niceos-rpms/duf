@@ -23,7 +23,7 @@
     "version": "4.0"
   },
   "identifiers": {
-    "purl_rpm": "pkg:rpm/duf@0.8.1-1"
+    "purl_rpm": "pkg:rpm/duf@0.9.1-1"
   },
   "language_ecosystems": {
     "pypi": {
@@ -33,13 +33,13 @@
     }
   },
   "last_diff_summary": {
-    "has_changes": false,
-    "sources_added": 0,
+    "has_changes": true,
+    "sources_added": 1,
     "sources_changed_same_name": 0,
-    "sources_removed": 0,
-    "spec_changed": false
+    "sources_removed": 1,
+    "spec_changed": true
   },
-  "lock_sha256": "603f562c5c4fd0a14f699336342c25a63c06d693f5aed923d354831cbc907bab",
+  "lock_sha256": "72d19b7efbe1962dbe1bb71fcab6be3a4417ac329359ab4ee96e37ffa12c01fa",
   "metadata_format": 2,
   "package_dir": "duf",
   "package_dir_policy": "spec-basename",
@@ -61,16 +61,16 @@
   "sources": {
     "items": [
       {
-        "dst_name": "v0.8.1.tar.gz",
-        "gost12": "71bf097a3d31046b129e4f416b97f3d45348150e1bc330b8f6e1603577274d5d",
+        "dst_name": "v0.9.1.tar.gz",
+        "gost12": "ce78ff7867c7758270087862f26495b65494d1c3f7cb3959754fda6358210b5e",
         "index": 0,
         "kind": "Source",
-        "pool_path": "v0.8.1.tar.gz",
-        "remote_url": "https://github.com/muesli/duf/archive/refs/tags/v0.8.1.tar.gz",
-        "sha256": "ebc3880540b25186ace220c09af859f867251f4ecaef435525a141d98d71a27a",
-        "size": 138214,
-        "token": "https://github.com/muesli/duf/archive/refs/tags/v0.8.1.tar.gz",
-        "wanted": "v0.8.1.tar.gz"
+        "pool_path": "v0.9.1.tar.gz",
+        "remote_url": "https://github.com/muesli/duf/archive/refs/tags/v0.9.1.tar.gz",
+        "sha256": "1334d8c1a7957d0aceebe651e3af9e1c1e0c6f298f1feb39643dd0bd8ad1e955",
+        "size": 140930,
+        "token": "https://github.com/muesli/duf/archive/refs/tags/v0.9.1.tar.gz",
+        "wanted": "v0.9.1.tar.gz"
       }
     ],
     "patches_total": 0,
@@ -79,16 +79,16 @@
   },
   "spec": {
     "epoch": null,
-    "evr": "0.8.1-1",
-    "gost12": "fffb9cbf67e6b2b826b42a37b9910929d067cd301627114e9fce120159941ee6",
+    "evr": "0.9.1-1",
+    "gost12": "d9e574628d9cd47c5f1483816b3de225be18a1a6c75c9eaba6b28432a078a33d",
     "license": "MIT",
     "name_tag": "duf",
-    "preprocessed_sha256": "1cd7b6411391024d9195dc8b955a48ef3a6284313ab0ac4d52c1050e8adbebe1",
+    "preprocessed_sha256": "8b85a91631c416ca6918e85e3b5c2315518e23bbe50667f89d45d0913afeb973",
     "release": "1",
-    "sha256": "429f78edbe860cb4000243a32136265ef3851a33843f8186b195cf28e90ff254",
+    "sha256": "d0792ea1c3b5736ce2b31f385268013068a5ec3a9841f3aaada788eb52539e94",
     "summary": "A disk usage and file system analyzer tool",
     "url": "https://github.com/muesli/duf",
-    "version": "0.8.1"
+    "version": "0.9.1"
   },
   "upstream_hints": {
     "github": [
