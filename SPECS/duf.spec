@@ -1,5 +1,5 @@
 Name:           duf
-Version:        0.8.1
+Version:        0.9.1
 Release:        1%{?dist}
 Summary:        A disk usage and file system analyzer tool
 Summary(ru):    Инструмент для отображения использования дискового пространства
@@ -47,5 +47,10 @@ install -Dm 0755 duf %{buildroot}%{_bindir}/duf
 %{_bindir}/duf
 
 %changelog
+* Tue Apr 28 2026 NiceOS Team <support@niceos.ru> - 0.9.1-1
+- EN: - Update to version 0.9.1 with fixes for manual version supply, tarball version inclusion, and git tree parsing
+- RU: - Обновление до версии 0.9.1 с исправлениями для ручного указания версии, включения номера версии в архивы и корректного разбора флага измененного дерева git
+
+
 * Sun Jan 11 2026 NiceOS Team <niceos@ncsgp.ru> - 0.8.1-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
